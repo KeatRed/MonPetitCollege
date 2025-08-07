@@ -1,12 +1,23 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 
+import { ClasseComponent } from '../app/components/classe/classe';
+import { ProfesseursComponent } from "./components/professeurs/professeurs";
+//import { NotesComponent } from './components/notes.component';
+
+
+// Importing the main App component
 @Component({
+  
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  standalone: true,
+  imports: [ ClasseComponent, ProfesseursComponent],
+  template: `
+
+<app-classe></app-classe>
+<app-professeurs></app-professeurs>
+
+  `
 })
 export class App {
-  protected readonly title = signal('mon-petit-college');
+
 }

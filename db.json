@@ -1,0 +1,25 @@
+{
+  "eleves": [
+    { "id": 1, "nom": "Durand", "prenom": "Alice", "genre": "F", "classeId": 1 },
+    { "id": 2, "nom": "Martin", "prenom": "Lucas", "genre": "M", "classeId": 2 },
+    { "id": 3, "nom": "Bernard", "prenom": "Emma", "genre": "F", "classeId": 1 },
+    { "id": 4, "nom": "Petit", "prenom": "Noah", "genre": "M", "classeId": 2 }
+  ],
+  "professeurs": [
+    { "id": 1, "nom": "Dupuis", "prenom": "Pierre", "genre": "M", "matiereIds": [1, 2] },
+    { "id": 2, "nom": "Leroy", "prenom": "Anne", "genre": "F", "matiereIds": [3] }
+  ],
+  "classes": [
+    { "id": 1, "nom": "Cinquième", "profPrincipalId": 1 },
+    { "id": 2, "nom": "Quatrième", "profPrincipalId": 2 }
+  ],
+  "matieres": [
+    { "id": 1, "nom": "Mathématiques" },
+    { "id": 2, "nom": "Physique" },
+    { "id": 3, "nom": "Français" }
+  ],
+  "notes": [
+    { "id": 1, "eleveId": 1, "matiereId": 1, "valeur": 16 },
+    { "id": 2, "eleveId": 1, "matiereId": 2, "valeur": 18 }
+  ]
+}
